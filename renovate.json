@@ -1,5 +1,4 @@
 {
-  {
   "customManagers": [
     {
       "customType": "regex",
@@ -11,5 +10,4 @@
       "datasourceTemplate": "node-version"
     }
   ]
-}
 }
