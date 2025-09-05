@@ -1,0 +1,15 @@
+{
+  {
+  "customManagers": [
+    {
+      "customType": "regex",
+      "fileMatch": ["/abc/"],
+      "matchStrings": [
+        "(?<depName>[^\\s]+):(?<currentValue>[^\\s]+)"
+      ],
+      "depNameTemplate": "node",
+      "datasourceTemplate": "node-version"
+    }
+  ]
+}
+}
